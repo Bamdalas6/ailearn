@@ -30,3 +30,13 @@ XP, levels, streaks, hearts, gems, daily quests, chests, the shop and badges are
 - The live chat loads `@anthropic-ai/sdk` from esm.sh. Bundle it yourself, since that page handles API keys.
 - Model prices in `js/bot.js` are hard-coded. Check them against Anthropic's pricing page.
 - "Ailearn" availability as a name has not been checked.
+
+## Deploying on Vercel
+
+The site is plain static files, so there is nothing to build.
+
+1. In Vercel choose **Add New → Project** and import `Bamdalas6/ailearn`.
+2. Leave Framework Preset as **Other**, and leave the build command and output directory empty (`vercel.json` already sets them).
+3. Click **Deploy**. Every push to `main` then redeploys automatically.
+
+Or from a terminal: `npx vercel` for a preview, `npx vercel --prod` for production.
