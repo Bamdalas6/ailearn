@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ailearn: learn AI, build projects, earn a certificate</title>
+  <meta name="description" content="Short AI lessons, quizzes, projects and certificates of completion.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+    <a class="brand" href="#/"><span class="logo">A</span> Ailearn</a>
+    <nav id="nav">
+      <a href="#/" data-route="">Learn</a>
+      <a href="#/quests" data-route="quests">Quests</a>
+      <a href="#/speed" data-route="speed">Speed round</a>
+      <a href="#/shop" data-route="shop">Shop</a>
+      <a href="#/progress" data-route="progress">My progress</a>
+      <a href="#/certificates" data-route="certificates">Certificates</a>
+      <span class="side-label">Studio</span>
+      <a href="#/studio" data-route="studio">New bot</a>
+      <a href="#/build" data-route="build">Builder</a>
+      <a href="#/test" data-route="test">Test chat</a>
+      <a href="#/export" data-route="export">Export</a>
+      <a href="#/privacy" data-route="privacy">Privacy</a>
+    </nav>
+    <p class="side-label">My bots</p>
+    <div id="bot-list" class="bot-list"></div>
+    <button id="sound" class="ghost" type="button">Sound</button>
+    <button id="theme" class="ghost" type="button">Switch theme</button>
+    <div class="maker">
+      <span class="maker-label">Made by</span>
+      <a href="https://x.com/bamdalas" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg><span>@bamdalas</span></a>
+      <a href="https://bamdalas.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>bamdalas.com</span></a>
+    </div>
+  </aside>
+  <div class="content">
+    <header id="status" aria-label="Your progress"></header>
+    <main id="view" tabindex="-1"></main>
+    <footer class="site-foot">
+      <p>Ailearn is built and maintained by <strong>bamdalas</strong>.</p>
+      <div class="foot-links">
+        <a class="pill" href="https://x.com/bamdalas" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>Follow on X</a>
+        <a class="pill" href="https://bamdalas.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>See my portfolio</a>
+      </div>
+    </footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
